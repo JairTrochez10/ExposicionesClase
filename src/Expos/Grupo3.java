@@ -3,7 +3,7 @@ package Expos;
 import javax.swing.*;
 import java.util.Scanner;
 
-public class grupo3 {
+public class Grupo3 {
     public void tabla(){
         int n1;
         n1= Integer.parseInt(JOptionPane.showInputDialog("Ingrese un numero: "));

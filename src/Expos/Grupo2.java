@@ -2,7 +2,7 @@ package Expos;
 
 import javax.swing.*;
 
-public class grupo2 {
+public class Grupo2 {
     public void menu1() {
         String opci;
         System.out.println("Menu de Opciones: ");
